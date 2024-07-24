@@ -16,6 +16,7 @@
 - [ ] If I enter incorrect credentials, I should see an error message indicating that the login attempt failed.
 - [ ] Upon successfully entering the date and submitting the form, I should be redirected to the home page.
 - [ ] The login session should remain active until I explicitly log out or the session expires due to inactivity.
+- [ ] I can choose to log into the demo user account by clicking on the "demo user" button.
 
 ## Feature 1
 * 
