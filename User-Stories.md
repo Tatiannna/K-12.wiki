@@ -1,5 +1,16 @@
 # User Stories
 
+## Landing Page
+* As a user, I want to access a well-designed landing page that provides clear information about the new product and includes easy-to-use call-to-action buttons, so that I can learn more about the product and take the next steps.
+
+Acceptance Criteria:
+- [ ] The landing page should have a modern, visually appealing design that aligns with the product’s branding.
+- [ ] It should feature a clear and compelling headline and subheadline that convey the product’s value proposition.
+- [ ] High-quality images or videos should be included to effectively showcase the product and its benefits.
+- [ ] The landing page should include prominent call-to-action buttons (e.g., "Sign Up for a Demo," "login", "signup") that are easy to find and click.
+- [ ] The landing page must be fully responsive, providing a smooth experience on desktops, tablets, and smartphones.
+- [ ] Page load times should be optimized to ensure quick access and minimal wait times.
+
 ## Sign Up
 * As a new user, I want to be able to sign up for an account so that I can interact with the platform.
 ### Acceptance Criteria
