@@ -18,5 +18,13 @@
 - [ ] The login session should remain active until I explicitly log out or the session expires due to inactivity.
 - [ ] I can choose to log into the demo user account by clicking on the "demo user" button.
 
-## Feature 1
-* 
+## Feature 1 - Assessments
+* As a student, I want to select my grade level from K to 12th and choose a subject from a list (e.g., Reading Comprehension, Math) before submitting an assessment, so that the system can ensure the assessment is appropriate for my grade level and subject of interest.
+   * When I am on the home page, I will have to select which grade level to submit an assessment.
+      * When I am on the selected grade level page, I will be given a list of subjects to choose either Reading Comprehension or Math.
+
+### Acceptance Criteria
+- [ ] If a grade level or subject of interest is not submitted properly, then the user should see error messages indicating what fields are required.
+- [ ] An assessment will be generated from an LLM API based on the selected grade level and area of subject.
+- [ ] The student will receive a confirmation message indicating that their assessment has been submitted successfully with their responses recorded and ensuring feedback is given.
+
