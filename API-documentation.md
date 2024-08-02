@@ -8,6 +8,7 @@ This document instructs on how to interact with the API's to manage and retrieve
 - endpoint: '/assessments'
 - Method: POST
 - Description: Generate a new assessment
+- Request Example:
 
 ```
 POST /assessments 
@@ -18,7 +19,6 @@ Content-Type: application/json
    "subject": math,
 }
 ```
-
 
 
 
