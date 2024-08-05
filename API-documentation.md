@@ -7,7 +7,7 @@ This document instructs on how to interact with the API's to manage and retrieve
 
 - endpoint: '/assessments'
 - Method: POST
-- Description: Generate a new assessment
+- Description: Generate a new assessment based on grade level and area of subject.
 - Request Example:
 
 ```
